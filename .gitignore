@@ -1,0 +1,12 @@
+.venv/
+venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+.vscode/
+*.db
+*.sqlite3
+locust_report/
+pytest-cache-files-*/

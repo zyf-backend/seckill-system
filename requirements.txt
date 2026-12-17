@@ -1,0 +1,17 @@
+# --- W1 基线阶段用到的 ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42          # MySQL 8 默认认证插件需要它，否则 pymysql 连不上
+pydantic>=2.6
+python-dotenv>=1.0
+
+# --- 压测 ---
+locust>=2.20
+
+# --- W2 用（Redis 预减库存）---
+redis>=5.0
+
+# --- W3 用（MQ 削峰）---
+pika>=1.3
